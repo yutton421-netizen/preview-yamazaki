@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>民泊やまざき｜栗原・若柳の蔵の宿</title>
+<meta name="description" content="宮城県栗原市若柳の民泊やまざきは、明治時代の蔵を改装した宿です。貸切利用ができ、種まき・収穫・干し柿作りの農業体験もあります。くりこま高原駅・新田駅まで送迎あり。ご予約・お問い合わせはお電話080-5554-7030へ。">
+<meta name="theme-color" content="#1D2827">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="民泊やまざき｜栗原・若柳の蔵の宿">
+<meta property="og:description" content="明治の蔵で眠る、栗原の夜。宮城県栗原市若柳、明治時代の蔵を改装した宿です。ご予約・お問い合わせはお電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1664716749118-d34364fb4019?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231D2827'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23E8EAE4' font-family='serif'%3E民%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;700&amp;display=swap">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "民泊やまざき",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "989-5503",
+    "addressCountry": "JP",
+    "addressRegion": "宮城県",
+    "addressLocality": "栗原市",
+    "streetAddress": "若柳下畑岡内谷川2"
+  },
+  "telephone": "080-5554-7030"
+}
+</script>
+<style>
+/* ===== 変数 ===== */
+:root {
+  /* 色：夕暮れの山の墨／漆喰の白／干し柿の朱（朱は電話ボタン専用） */
+  --ink: #1D2827;
+  --ink-deep: #141C1B;
+  --plaster: #E8EAE4;
+  --kaki: #B94A12;
+  --kaki-dark: #9A3B0C;
+  --on-light: #1D2827;
+  --on-light-sub: #52605D;
+  --on-dark: #E8EAE4;
+  --on-dark-sub: #B3BEB9;
+  --line-light: rgba(29, 40, 39, .24);
+  --line-dark: rgba(232, 234, 228, .28);
+  /* 書体 */
+  --font-head: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字サイズ */
+  --fs-xl: 45px;
+  --fs-lg: 40px;
+  --fs-md: 26px;
+  --fs-sm: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白・角丸 */
+  --gutter: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.86) contrast(1.05) sepia(.08);
+}
+@media (min-width: 768px) {
+  :root { --fs-xl: 56px; --fs-md: 32px; --fs-sm: 24px; --gutter: 40px; --section: 120px; }
+}
+
+/* ===== 基本 ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--ink-deep); color: var(--on-light);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  overflow-wrap: anywhere; line-break: strict;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+p { text-wrap: pretty; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.4; letter-spacing: .08em; }
+img { display: block; width: 100%; height: auto; object-fit: cover; background: #3A423C; filter: var(--photo); }
+a { color: inherit; }
+a, button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--plaster); color: var(--on-light); --sub: var(--on-light-sub); --line: var(--line-light); }
+.section-dark { background: var(--ink); color: var(--on-dark); --sub: var(--on-dark-sub); --line: var(--line-dark); }
+.section-label { display: block; margin-bottom: 16px; font-size: var(--fs-note); line-height: 1.4; letter-spacing: .16em; color: var(--sub); }
+.section-title { font-size: var(--fs-md); }
+.note { font-size: var(--fs-note); color: var(--sub); }
+
+/* ===== 電話ボタン ===== */
+.call-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 16px;
+  width: 100%; min-height: 72px; padding: 8px 24px;
+  background: var(--kaki); color: #fff; border-radius: var(--radius);
+  text-decoration: none; transition: background-color .2s;
+}
+.call-button:hover { background: var(--kaki-dark); }
+.call-button svg { flex: none; width: 24px; height: 24px; }
+.call-button-text { font-weight: 500; line-height: 1.5; letter-spacing: .04em; }
+.call-button-number { display: block; font-weight: 400; letter-spacing: .08em; }
+@media (min-width: 768px) { .call-button { width: auto; min-width: 336px; } }
+
+/* ===== ヘッダー ===== */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--on-dark); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding-top: env(safe-area-inset-top); }
+.header-name { font-family: var(--font-head); font-weight: 700; letter-spacing: .16em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-right: -8px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* ===== ファーストビュー ===== */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--ink); color: #fff; }
+.hero-photo, .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-photo img { object-position: 50% 50%; animation: slow-zoom 20s ease-out both; }
+.hero::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(14, 21, 20, .9) 0, rgba(14, 21, 20, .6) 34%, rgba(14, 21, 20, .06) 58%, rgba(14, 21, 20, .46) 100%),
+    linear-gradient(to left, rgba(14, 21, 20, .46), rgba(14, 21, 20, 0) 50%);
+}
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero-inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding-top: 72px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.hero-catch {
+  align-self: flex-end; writing-mode: vertical-rl;
+  font-family: var(--font-head); font-weight: 700; line-height: 1.4; letter-spacing: .08em;
+  font-size: clamp(32px, 5.4svh, var(--fs-xl)); white-space: nowrap;
+}
+.hero-catch span { display: block; }
+.hero-catch span + span { margin-top: 2.2em; }
+.hero-name { font-size: var(--fs-lg); letter-spacing: .12em; line-height: 1.4; white-space: nowrap; }
+.hero-sub { margin: 8px 0 24px; }
+@media (min-width: 768px) {
+  .hero-inner { padding-top: 96px; padding-bottom: 64px; }
+  .hero-catch { font-size: clamp(40px, 7.2svh, var(--fs-xl)); }
+  .hero-body { position: absolute; left: var(--gutter); bottom: 64px; }
+}
+
+/* ===== 選ばれる理由 ===== */
+.reason-list { margin-top: 64px; display: grid; gap: 80px; }
+.reason-item img { aspect-ratio: 3 / 2; }
+.reason-photo { margin-inline: calc(var(--gutter) * -1) 0; }
+.reason-item:nth-child(even) .reason-photo { margin-inline: 0 calc(var(--gutter) * -1); }
+.reason-text { margin-top: 24px; }
+.reason-number { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-sm); line-height: 1; }
+.reason-number::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.reason-text h3 { font-size: var(--fs-sm); margin-bottom: 16px; }
+@media (min-width: 768px) {
+  .reason-list { gap: 120px; margin-top: 96px; }
+  .reason-item { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; }
+  .reason-item:nth-child(even) { grid-template-columns: 5fr 7fr; }
+  .reason-item:nth-child(even) .reason-photo { order: 2; }
+  .reason-photo, .reason-item:nth-child(even) .reason-photo { margin-inline: 0; }
+  .reason-text { margin-top: 0; }
+}
+@media (min-width: 1024px) {
+  .reason-item, .reason-item:nth-child(even) { gap: 64px; }
+  .reason-photo { margin-left: calc((100vw - 1100px) / -4) !important; }
+  .reason-item:nth-child(even) .reason-photo { margin-left: 0 !important; margin-right: calc((100vw - 1100px) / -4); }
+}
+@media (min-width: 1024px) and (max-width: 1100px) {
+  .reason-photo, .reason-item:nth-child(even) .reason-photo { margin-inline: 0 !important; }
+}
+
+/* ===== 宿の紹介：蔵の扉が開く ===== */
+.stay-title { margin-bottom: 64px; }
+.kura-window { position: relative; margin: 16px; }
+.kura-window::before, .kura-window::after { content: ""; position: absolute; border: 1px solid var(--line); pointer-events: none; }
+.kura-window::before { inset: -8px; }
+.kura-window::after { inset: -16px; }
+.kura-opening { position: relative; overflow: hidden; perspective: 1600px; background: #100C08; }
+.kura-opening img { aspect-ratio: 4 / 5; object-position: 50% 60%; }
+.kura-door { position: absolute; top: 0; bottom: 0; width: 50.2%; background: var(--plaster); transition: transform 1.8s cubic-bezier(.6, .02, .2, 1) .2s; }
+.kura-door::before, .kura-door::after { content: ""; position: absolute; border: 1px solid rgba(29, 40, 39, .3); }
+.kura-door::before { inset: 16px; }
+.kura-door::after { inset: 24px; }
+.kura-door-left { left: 0; transform-origin: left center; transform: rotateY(-90deg); }
+.kura-door-right { right: 0; transform-origin: right center; transform: rotateY(90deg); }
+.js .kura-window:not(.is-visible) .kura-door { transform: rotateY(0); }
+.stay-note { margin-top: 32px; text-align: right; }
+.stay-detail { margin-top: 64px; display: grid; gap: 40px; }
+.stay-photo img { aspect-ratio: 3 / 4; }
+.stay-text { display: grid; gap: 40px; align-content: end; }
+.stay-text h3 { font-size: var(--fs-sm); margin-bottom: 16px; }
+.stay-text div + div { padding-top: 40px; border-top: 1px solid var(--line); }
+.stay-place { display: none; }
+@media (min-width: 768px) {
+  .kura-opening img { aspect-ratio: 16 / 9; object-position: 50% 62%; }
+  .stay-detail { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 96px; }
+}
+@media (min-width: 1024px) {
+  .stay-detail { grid-template-columns: 5fr 6fr auto; }
+  .stay-place { display: block; writing-mode: vertical-rl; font-family: var(--font-head); font-size: var(--fs-sm); letter-spacing: .4em; line-height: 1; color: var(--sub); }
+}
+
+/* ===== 宿泊案内 ===== */
+.guide-layout { display: grid; gap: 40px; }
+.guide-list { border-top: 1px solid var(--line); }
+.guide-row { padding-block: 24px; border-bottom: 1px solid var(--line); }
+.guide-row dt { font-family: var(--font-head); font-weight: 700; letter-spacing: .08em; }
+.guide-action { margin-top: 40px; }
+@media (min-width: 768px) {
+  .guide-row { display: grid; grid-template-columns: 160px 1fr; gap: 24px; }
+}
+@media (min-width: 1024px) {
+  .guide-layout { grid-template-columns: 4fr 7fr; gap: 64px; }
+}
+
+/* ===== アクセス ===== */
+.access-layout { margin-top: 40px; display: grid; gap: 40px; }
+.access-info { display: grid; gap: 24px; align-content: start; }
+.access-info address { font-style: normal; }
+.access-info .place { font-family: var(--font-head); font-weight: 700; font-size: var(--fs-sm); letter-spacing: .08em; line-height: 1.4; margin-bottom: 8px; }
+.text-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.text-link:hover, .header-call:hover { text-decoration-thickness: 2px; }
+.access-map { margin-inline: calc(var(--gutter) * -1); background: #3A423C; }
+.access-map iframe { display: block; width: 100%; height: 360px; border: 0; filter: saturate(.7); }
+@media (min-width: 768px) {
+  .access-layout { grid-template-columns: 5fr 7fr; margin-top: 64px; }
+  .access-map { margin-inline: 0; }
+  .access-map iframe { height: 440px; }
+}
+
+/* ===== よくある質問 ===== */
+.faq-list { margin-top: 40px; border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item h3 { font: inherit; letter-spacing: 0; }
+.faq-question {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit;
+  font: 700 18px/1.5 var(--font-head); letter-spacing: .06em; text-align: left; cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; display: none; }
+.js .faq-mark { display: block; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 2px; background: currentColor; transition: transform .25s; }
+.faq-mark::after { transform: rotate(90deg); }
+[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 40px 24px 0; }
+@media (min-width: 1024px) {
+  .faq-layout { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+
+/* ===== 最終CTA ===== */
+.final { position: relative; overflow: hidden; background: var(--ink); color: #fff; }
+.final > img { position: absolute; inset: 0; width: 100%; height: 100%; object-position: 72% 50%; }
+.final::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(14, 21, 20, .5), rgba(14, 21, 20, .74)); }
+.final-inner { position: relative; z-index: 2; padding-block: 120px; }
+.final-title { font-size: var(--fs-md); line-height: 1.6; }
+.final-text { margin: 24px 0 40px; }
+@media (min-width: 768px) {
+  .final-inner { padding-block: 200px; }
+  .final-title { font-size: var(--fs-lg); }
+}
+
+/* ===== フッター ===== */
+.site-footer { background: var(--ink-deep); color: var(--on-dark); --sub: var(--on-dark-sub); padding-block: 64px 40px; }
+.footer-name { font-family: var(--font-head); font-weight: 700; font-size: var(--fs-sm); letter-spacing: .16em; }
+.footer-info { margin-block: 16px 40px; }
+.site-footer .note + .note { margin-top: 8px; }
+
+/* ===== スマホ固定バー ===== */
+.call-bar {
+  position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; gap: 16px;
+  min-height: calc(var(--bar) + env(safe-area-inset-bottom)); padding: 0 20px env(safe-area-inset-bottom);
+  background: var(--kaki); color: #fff; text-decoration: none; font-weight: 500; letter-spacing: .08em;
+  visibility: hidden; transform: translateY(100%); transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-shown { visibility: visible; transform: none; }
+.call-bar svg { width: 20px; height: 20px; }
+.call-bar:focus-visible { outline-offset: -6px; }
+@media (max-width: 767px) { body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); } }
+@media (min-width: 768px) { .call-bar { display: none; } }
+
+/* ===== 動き ===== */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .js .kura-window:not(.is-visible) .kura-door-left { transform: rotateY(-90deg); }
+  .js .kura-window:not(.is-visible) .kura-door-right { transform: rotateY(90deg); }
+}
+</style>
+</head>
+<body>
+
+<!-- 電話アイコン（共通） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="icon-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 3h4l2 5-2.6 1.8a12 12 0 0 0 5.8 5.8L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container header-inner">
+    <span class="header-name">民泊やまざき</span>
+    <a class="header-call" href="tel:08055547030">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <picture class="hero-photo">
+      <source media="(max-width: 767px)" width="800" height="1500" srcset="https://images.unsplash.com/photo-1664716749118-d34364fb4019?q=70&amp;w=800&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.62&amp;fp-y=.5">
+      <img src="https://images.unsplash.com/photo-1664716749118-d34364fb4019?q=75&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1664716749118-d34364fb4019?q=75&amp;w=1600&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1664716749118-d34364fb4019?q=70&amp;w=2200&amp;auto=format&amp;fit=crop 2200w"
+        sizes="100vw" width="1600" height="1068" alt="夕暮れの空の下、実った稲が広がる田んぼと里山の稜線" fetchpriority="high" loading="eager"
+        data-fallback="https://images.unsplash.com/photo-1761052878450-b4392efbf952?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+    </picture>
+    <div class="container hero-inner">
+      <p class="hero-catch"><span>明治の蔵で眠る、</span><span>栗原の夜。</span></p>
+      <div class="hero-body">
+        <h1 class="hero-name">民泊やまざき</h1>
+        <p class="hero-sub"><span class="phrase">宮城県栗原市若柳、</span><span class="phrase">明治時代の蔵を改装した宿。</span><br><span class="phrase">種まき、収穫、干し柿作りも</span><span class="phrase">体験できます。</span></p>
+        <a class="call-button" href="tel:08055547030">
+          <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+          <span class="call-button-text">電話で予約・問い合わせる<span class="call-button-number">080-5554-7030</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light" id="reason">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label" lang="en">REASON</span>
+        <h2 class="section-title"><span class="phrase">泊まる理由は、</span><span class="phrase">蔵と畑と駅の送迎。</span></h2>
+      </div>
+      <div class="reason-list">
+        <article class="reason-item">
+          <figure class="reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1723138745104-9f632ff59a07?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.24&amp;fp-y=.5&amp;fp-z=1.55"
+              srcset="https://images.unsplash.com/photo-1723138745104-9f632ff59a07?q=75&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.24&amp;fp-y=.5&amp;fp-z=1.55 800w, https://images.unsplash.com/photo-1723138745104-9f632ff59a07?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.24&amp;fp-y=.5&amp;fp-z=1.55 1200w"
+              sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="西日を受ける、漆喰の白壁となまこ壁の蔵" loading="lazy"
+              data-fallback="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <p class="reason-number">01</p>
+            <h3><span class="phrase">明治時代の蔵に、</span><span class="phrase">泊まる。</span></h3>
+            <p>民泊やまざきは、明治時代の蔵を改装した宿です。かつての蔵が、いまは旅の人を迎えています。</p>
+          </div>
+        </article>
+        <article class="reason-item">
+          <figure class="reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1762980623026-c22d28494369?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.5&amp;fp-z=1.14"
+              srcset="https://images.unsplash.com/photo-1762980623026-c22d28494369?q=75&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.5&amp;fp-z=1.14 800w, https://images.unsplash.com/photo-1762980623026-c22d28494369?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.5&amp;fp-z=1.14 1200w"
+              sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="ひもに吊るして干した柿と、柿を整える手元" loading="lazy"
+              data-fallback="https://images.unsplash.com/photo-1762980623813-19a736677bcc?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <p class="reason-number">02</p>
+            <h3><span class="phrase">種をまき、穫り、</span><span class="phrase">柿を干す。</span></h3>
+            <p>種まき、収穫、干し柿作りの農業体験ができます。体験できる時期と内容は、お電話で確かめてください。</p>
+          </div>
+        </article>
+        <article class="reason-item">
+          <figure class="reason-photo reveal">
+            <img src="https://images.unsplash.com/photo-1566822037408-6d0afee39f4d?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1566822037408-6d0afee39f4d?q=75&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1566822037408-6d0afee39f4d?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="田んぼの間をまっすぐ延びる線路と、雲のかかる山並み" loading="lazy"
+              data-fallback="https://images.unsplash.com/photo-1761052878450-b4392efbf952?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop">
+          </figure>
+          <div class="reason-text reveal" style="--delay:.1s">
+            <p class="reason-number">03</p>
+            <h3><span class="phrase">車がなくても、</span><span class="phrase">若柳まで来られる。</span></h3>
+            <p>くりこま高原駅と新田駅まで、送迎があります。ご利用の駅は、予約のお電話でお伝えください。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark" id="stay">
+    <div class="container">
+      <div class="stay-title reveal">
+        <span class="section-label" lang="en">STAY</span>
+        <h2 class="section-title"><span class="phrase">扉の向こうは、</span><span class="phrase">明治の蔵。</span></h2>
+      </div>
+      <figure>
+        <div class="kura-window" data-observe>
+          <div class="kura-opening">
+            <img src="https://images.unsplash.com/photo-1682787283049-d37de81646b4?q=75&amp;w=1600&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1682787283049-d37de81646b4?q=75&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1682787283049-d37de81646b4?q=75&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+              sizes="(min-width: 1100px) 1020px, 100vw" width="1600" height="1200" alt="格子越しの光が畳に差し込む、障子のある和室" loading="lazy"
+              data-fallback="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=75&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop">
+            <span class="kura-door kura-door-left" aria-hidden="true"></span>
+            <span class="kura-door kura-door-right" aria-hidden="true"></span>
+          </div>
+        </div>
+        <figcaption class="note stay-note">写真はイメージです</figcaption>
+      </figure>
+      <div class="stay-detail">
+        <figure class="stay-photo reveal">
+          <img src="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=75&amp;w=800&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=75&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=75&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 768px) 42vw, 100vw" width="800" height="1200" alt="黒い梁と柱時計、奥の座敷に庭の明かりが見える古い日本家屋" loading="lazy"
+            data-fallback="https://images.unsplash.com/photo-1682787283049-d37de81646b4?q=75&amp;w=800&amp;auto=format&amp;fit=crop">
+        </figure>
+        <div class="stay-text">
+          <div class="reveal">
+            <h3><span class="phrase">若柳下畑岡の田園に、</span><span class="phrase">貸切の夜を。</span></h3>
+            <p>民泊やまざきは、栗原市若柳下畑岡の田園にあります。蔵の宿は、貸切で利用できます。</p>
+          </div>
+          <div class="reveal" style="--delay:.1s">
+            <h3><span class="phrase">震災を経験した夫妻の、</span><span class="phrase">防災談義。</span></h3>
+            <p>オーナー夫妻による「防災談義」があります。震災を経験した夫妻から、じかに聞ける話です。</p>
+          </div>
+        </div>
+        <p class="stay-place" aria-hidden="true">栗原市若柳下畑岡</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-light" id="guide">
+    <div class="container guide-layout">
+      <div class="reveal">
+        <span class="section-label" lang="en">GUIDE</span>
+        <h2 class="section-title"><span class="phrase">貸切で泊まれる。</span><span class="phrase">相談は電話1本。</span></h2>
+      </div>
+      <div class="reveal" style="--delay:.1s">
+        <dl class="guide-list">
+          <div class="guide-row"><dt>貸切</dt><dd>貸切利用ができます</dd></div>
+          <div class="guide-row"><dt>農業体験</dt><dd>種まき・収穫・干し柿作り</dd></div>
+          <div class="guide-row"><dt>料金・空き状況</dt><dd>お電話でお問い合わせください</dd></div>
+          <div class="guide-row"><dt>予約の方法</dt><dd>お電話で直接、ご希望の日をお伝えください</dd></div>
+        </dl>
+        <div class="guide-action">
+          <a class="call-button" href="tel:08055547030">
+            <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+            <span class="call-button-text">電話で予約・問い合わせる<span class="call-button-number">080-5554-7030</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark" id="access">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label" lang="en">ACCESS</span>
+        <h2 class="section-title"><span class="phrase">くりこま高原駅から、</span><span class="phrase">蔵の宿へ。</span></h2>
+      </div>
+      <div class="access-layout">
+        <div class="access-info reveal">
+          <address>
+            <p class="place">民泊やまざき</p>
+            <p>〒989-5503<br><span class="phrase">宮城県栗原市</span><span class="phrase">若柳下畑岡内谷川2</span></p>
+            <p>電話 <a class="text-link" href="tel:08055547030">080-5554-7030</a></p>
+          </address>
+          <p><span class="phrase">くりこま高原駅・新田駅まで</span><span class="phrase">送迎があります。</span></p>
+          <p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%A0%97%E5%8E%9F%E5%B8%82%E8%8B%A5%E6%9F%B3%E4%B8%8B%E7%95%91%E5%B2%A1%E5%86%85%E8%B0%B7%E5%B7%9D2" target="_blank" rel="noopener">Googleマップで場所を開く</a></p>
+        </div>
+        <div class="access-map reveal" style="--delay:.1s">
+          <iframe src="https://maps.google.com/maps?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%A0%97%E5%8E%9F%E5%B8%82%E8%8B%A5%E6%9F%B3%E4%B8%8B%E7%95%91%E5%B2%A1%E5%86%85%E8%B0%B7%E5%B7%9D2&amp;output=embed" title="民泊やまざき（宮城県栗原市若柳下畑岡内谷川2）の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light" id="faq">
+    <div class="container faq-layout">
+      <div class="reveal">
+        <span class="section-label" lang="en">FAQ</span>
+        <h2 class="section-title"><span class="phrase">電話の前に、</span><span class="phrase">知っておきたい3つ。</span></h2>
+      </div>
+      <div class="faq-list reveal" style="--delay:.1s">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればよいですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>お電話で直接ご予約ください。空き状況と料金も、同じ番号へお問い合わせください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">貸切にできますか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>できます。貸切利用のある宿です。ご希望の日と人数を、お電話でお知らせください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">駅からの送迎はありますか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>あります。送迎の駅は、くりこま高原駅と新田駅です。時間はお電話でご相談ください。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="final" id="contact">
+    <img src="https://images.unsplash.com/photo-1666593823687-c2e2101a33c5?q=70&amp;w=1600&amp;auto=format&amp;fit=crop"
+      srcset="https://images.unsplash.com/photo-1666593823687-c2e2101a33c5?q=70&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1666593823687-c2e2101a33c5?q=70&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+      sizes="(min-width: 768px) 100vw, 220vw" width="1600" height="1067" alt="黄金色に実った田んぼの奥に建つ、瓦屋根の農家" loading="lazy"
+      data-fallback="https://images.unsplash.com/photo-1761052878450-b4392efbf952?q=70&amp;w=1600&amp;auto=format&amp;fit=crop">
+    <div class="container final-inner reveal">
+      <h2 class="final-title"><span class="phrase">明治の蔵で眠る、</span><span class="phrase">栗原の夜。</span></h2>
+      <p class="final-text"><span class="phrase">泊まりたい日が決まったら、</span><span class="phrase">お電話ください。</span></p>
+      <a class="call-button" href="tel:08055547030">
+        <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+        <span class="call-button-text">電話で予約・問い合わせる<span class="call-button-number">080-5554-7030</span></span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">民泊やまざき</p>
+    <p class="footer-info"><span class="phrase">〒989-5503 宮城県栗原市</span><span class="phrase">若柳下畑岡内谷川2</span><br>電話 <a class="text-link" href="tel:08055547030">080-5554-7030</a></p>
+    <p class="note">このサイトは民泊やまざきの紹介ページです。掲載している写真はすべてイメージです。</p>
+    <p class="note">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー（ファーストビューを過ぎてから表示） -->
+<a class="call-bar" id="call-bar" href="tel:08055547030"><svg aria-hidden="true"><use href="#icon-phone"/></svg>電話する</a>
+
+<script>
+(function () {
+  // 写真が読めないときは、同じテーマの写真に1度だけ差し替える
+  document.querySelectorAll('img[data-fallback]').forEach(function (img) {
+    function swap() {
+      var url = img.dataset.fallback;
+      if (!url) return;
+      img.removeAttribute('data-fallback');
+      if (img.parentNode.tagName === 'PICTURE') img.parentNode.querySelectorAll('source').forEach(function (s) { s.remove(); });
+      img.removeAttribute('srcset');
+      img.src = url;
+    }
+    img.onerror = swap;
+    if (img.complete && img.currentSrc && !img.naturalWidth) swap();
+  });
+
+  // アコーディオン
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function toggle(open) { button.setAttribute('aria-expanded', String(open)); answer.hidden = !open; }
+    toggle(false);
+    button.addEventListener('click', function () { toggle(answer.hidden); });
+  });
+
+  // フェードイン・蔵の扉・固定バー
+  var targets = document.querySelectorAll('.reveal, [data-observe]');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    targets.forEach(function (el) { el.classList.add('is-visible'); });
+    bar.classList.add('is-shown');
+    return;
+  }
+  var show = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      show.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  var door = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      door.unobserve(entry.target);
+    });
+  }, { threshold: .45 });
+  targets.forEach(function (el) { (el.hasAttribute('data-observe') ? door : show).observe(el); });
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-shown', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
